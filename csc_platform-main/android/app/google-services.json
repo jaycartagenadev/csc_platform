@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1053176169640",
+    "project_id": "cscore-3941f",
+    "storage_bucket": "cscore-3941f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1053176169640:android:9aa199faf8cf9184386e9d",
+        "android_client_info": {
+          "package_name": "com.example.csc_platform"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKfYZRMQdn38-J81QUZlWIlAQ2Mw8H4Nw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1053176169640:android:20ea7aebdf99ef29386e9d",
+        "android_client_info": {
+          "package_name": "com.example.csc_platform_admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKfYZRMQdn38-J81QUZlWIlAQ2Mw8H4Nw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
